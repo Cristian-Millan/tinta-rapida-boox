@@ -1,0 +1,7 @@
+<!doctype html><html lang="es"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Tinta rápida</title><body style="margin:0"><script type="module">
+const name = new URLSearchParams(location.search).get('widgetName');
+if(['index','hoja'].includes(name)) {
+ const s=document.createElement('script'); s.type='module'; s.src=name+'-sandbox.js'; document.body.appendChild(s);
+}
+else if(window.top===window.self){document.body.textContent="Tinta rápida activa. Abre RemNote → Plugins → Desarrollar → Desarrollar desde localhost."}
+</script></body></html>
