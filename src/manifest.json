@@ -4,10 +4,10 @@
  "id":"tinta-rapida-boox",
  "name":"Tinta rápida",
  "author":"Tinta rápida",
- "version":{"major":0,"minor":2,"patch":0},
+ "version":{"major":0,"minor":2,"patch":1},
  "theme":[],
  "enableOnMobile":true,
  "description":"Hoja de escritura con tinta directa y guardado local.",
  "requestNative":false,
- "requiredScopes":[]
+ "requiredScopes":[{"type":"FocusedSubtree","level":"Read"}]
 }

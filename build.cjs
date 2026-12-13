@@ -1,3 +1,5 @@
+const manifest=require("./src/manifest.json");
+require("node:assert/strict").deepEqual(manifest.requiredScopes,[{type:"FocusedSubtree",level:"Read"}],"Revisar los permisos de activación de Tinta rápida");
 const fs=require('fs'),es=require('esbuild');
 const result=require('@remnote/plugin-sdk/dist/lib').parseManifest(require('./src/manifest.json'));
 console.log(result);if(!result.success)process.exit(1);
